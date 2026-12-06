@@ -1,0 +1,18 @@
+Exactness check (§8.2): 192 checks, limit 5.21e-05, smallest tail 0.04159, flags 0
+
+Protocol v5.0 §8.3: recommended variant and rule (block cate_main)
+  pooled   D        level conditions  80  largest upper limit 0.1187  valid false  power score 0.9163
+  pooled   M        level conditions  80  largest upper limit 0.1509  valid false  power score 0.9499
+  pooled   combined level conditions  80  largest upper limit 0.0382  valid true   power score 0.8984
+  separate D        level conditions  80  largest upper limit 0.1135  valid false  power score 0.8991
+  separate M        level conditions  80  largest upper limit 0.1751  valid false  power score 0.9371
+  separate combined level conditions  80  largest upper limit 0.0373  valid true   power score 0.8730
+Recommended: pooled combined
+
+Protocol v5.0 §8.4: heterogeneity test (upper limit under (0,0) and (0.5,0.5))
+  pooled   D        largest upper limit 0.0512  recommended true
+  pooled   M        largest upper limit 0.0444  recommended true
+  pooled   combined largest upper limit 0.0206  recommended true
+  separate D        largest upper limit 0.0467  recommended true
+  separate M        largest upper limit 0.0399  recommended true
+  separate combined largest upper limit 0.0164  recommended true

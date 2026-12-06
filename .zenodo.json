@@ -1,0 +1,21 @@
+{
+  "title": "SPCE simulation study: protocols, code and results",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Deja, Marek",
+      "affiliation": "Jagiellonian University, Krakow, Poland",
+      "orcid": "0000-0003-0015-2322"
+    }
+  ],
+  "description": "Registered protocols, simulation code and results of the Monte Carlo study of SPCE (Synthetic Permutation Causal Evaluator), a randomization test for the effect of an intervention on a group of treated units in a panel: average effects on the treated and effects in subgroups.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "randomization test",
+    "synthetic control",
+    "research evaluation",
+    "Monte Carlo simulation",
+    "bibliometrics"
+  ],
+  "language": "eng"
+}

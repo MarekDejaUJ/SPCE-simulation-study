@@ -1,0 +1,13 @@
+Headline rule of block main (SPCE_SIM_PLAN_v4.0 §8.3)
+cells: 18
+rule M       primary null conditions 54  largest upper limit 0.2793  threat null conditions 36  largest upper limit 0.0668  criterion A false  criterion B false  power score 0.8154 (MCSE 0.0004)  verdicts anti-conservative 27, calibrated 58, indeterminate 5
+rule D       primary null conditions 54  largest upper limit 0.0630  threat null conditions 36  largest upper limit 0.1457  criterion A false  criterion B true   power score 0.7635 (MCSE 0.0004)  verdicts anti-conservative 9, calibrated 70, indeterminate 11
+rule robust  primary null conditions 54  largest upper limit 0.0446  threat null conditions 36  largest upper limit 0.0285  criterion A true   criterion B true   power score 0.7132 (MCSE 0.0004)  verdicts calibrated 7, conservative 61, indeterminate 22
+power score M minus D: +0.0519 (MCSE 0.0005)
+power score M minus robust: +0.1022 (MCSE 0.0004)
+power score D minus robust: +0.0503 (MCSE 0.0003)
+smallest effect with power 0.80 under random assignment (mean over tail levels and both signs), by treated units:
+  rule M  n1 10: 0.491  n1 20: 0.326  n1 30: 0.263  n1 40: 0.224  n1 50: 0.192  n1 100: 0.153
+  rule D  n1 10: 0.593  n1 20: 0.380  n1 30: 0.294  n1 40: 0.258  n1 50: 0.228  n1 100: 0.167
+  rule robust  n1 10: 0.625  n1 20: 0.393  n1 30: 0.307  n1 40: 0.267  n1 50: 0.240  n1 100: 0.172
+RESULT: headline rule = robust (both routes reject)  (criterion A: all 90 null conditions)
