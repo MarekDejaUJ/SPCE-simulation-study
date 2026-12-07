@@ -17,5 +17,13 @@
     "Monte Carlo simulation",
     "bibliometrics"
   ],
-  "language": "eng"
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24921494",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
 }

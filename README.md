@@ -30,7 +30,7 @@ results/subgroups/  summary.csv and DECISION.txt per block
 ```
 
 The row-level results (one line per replication, assignment regime, effect and rule; 20,600 files,
-3.8 GB uncompressed) are archived separately: [DOI to be added].
+3.8 GB uncompressed) are archived separately: https://doi.org/10.5281/zenodo.24921494.
 
 ## Reproducing the results
 
